@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&duration=3200&pause=1400&color=D9B56A&center=true&vCenter=true&width=720&lines=Hunting+N%2B1+queries+since+2024;Rest+at+the+bonfire.+Run+EXPLAIN.+Try+again.;4%2C016+queries+%E2%86%92+118.+Git+gud%2C+ORM.;Profiling+by+day%2C+trail-braking+by+night;Box%2C+box.+OPcache+on." alt="Hunting N+1 queries since 2024">
+  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=22&duration=3200&pause=1400&color=D9B56A&center=true&vCenter=true&width=720&lines=Chasing+purple+sectors+in+production;p99+is+the+only+lap+time+that+counts;Rest+at+the+bonfire.+Run+EXPLAIN.+Try+again.;4%2C016+queries+%E2%86%92+118.+Git+gud%2C+ORM.;Profiling+by+day%2C+trail-braking+by+night;Box%2C+box.+OPcache+on." alt="Chasing purple sectors in production">
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ Same loop in the sim rig: find the slow sector, fix it, go again.
 | **The Gatekeeper** · e-Albania and AKSHI | - | **integrated** | government APIs, queued document delivery with retries |
 
 <p align="center">
-  <img src="assets/felled.svg" width="100%" alt="N+1 queries felled">
+  <img src="assets/felled.svg" width="100%" alt="N+1 queries felled. CPU furnace felled. New purple sector. Slow tests felled. Backup wraith felled.">
 </p>
 
 ### 🎒 Loadout

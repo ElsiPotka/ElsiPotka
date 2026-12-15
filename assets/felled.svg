@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t">
-  <title id="t">N+1 queries felled</title>
+  <title id="t">N+1 queries felled. CPU furnace felled. New purple sector. Slow tests felled. Backup wraith felled.</title>
   <defs>
     <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#f6e6b8"/><stop offset=".55" stop-color="#d9b56a"/><stop offset="1" stop-color="#9c7434"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ead6ff"/><stop offset=".55" stop-color="#b57cff"/><stop offset="1" stop-color="#7a3fd1"/>
     </linearGradient>
     <linearGradient id="band" x1="0" x2="1">
       <stop offset="0" stop-color="#2a2016" stop-opacity="0"/><stop offset=".5" stop-color="#2a2016"/><stop offset="1" stop-color="#2a2016" stop-opacity="0"/>
@@ -11,43 +14,67 @@
     <clipPath id="card"><rect width="1200" height="150" rx="18"/></clipPath>
   </defs>
   <style>
-    .msg{transform-box:fill-box;transform-origin:center;animation:felled 7s ease-out infinite}
-    @keyframes felled{0%,72%{opacity:1;transform:scale(1)}82%,88%{opacity:0;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
-    @keyframes r0{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-58px,-99px);opacity:0}}
-    @keyframes r1{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(55px,-77px);opacity:0}}
-    @keyframes r2{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-44px,-92px);opacity:0}}
-    @keyframes r3{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-21px,-85px);opacity:0}}
-    @keyframes r4{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(43px,-75px);opacity:0}}
-    @keyframes r5{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-28px,-78px);opacity:0}}
-    @keyframes r6{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(4px,-82px);opacity:0}}
-    @keyframes r7{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-30px,-73px);opacity:0}}
-    @keyframes r8{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(6px,-115px);opacity:0}}
-    @keyframes r9{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(25px,-103px);opacity:0}}
-    @keyframes r10{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-8px,-75px);opacity:0}}
-    @keyframes r11{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-25px,-94px);opacity:0}}
-    @keyframes r12{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-56px,-114px);opacity:0}}
-    @keyframes r13{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(0px,-82px);opacity:0}}
+    .m{transform-box:fill-box;transform-origin:center;animation:felled 18.0s ease-out infinite}
+    @keyframes felled{0%{opacity:0;transform:scale(1.12)}3%{opacity:1;transform:scale(1)}16.0%{opacity:1;transform:scale(1)}19.0%,100%{opacity:0;transform:scale(1)}}
+    @keyframes r0{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-13px,-73px);opacity:0}}
+    @keyframes r1{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-8px,-111px);opacity:0}}
+    @keyframes r2{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-28px,-98px);opacity:0}}
+    @keyframes r3{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(32px,-79px);opacity:0}}
+    @keyframes r4{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-7px,-86px);opacity:0}}
+    @keyframes r5{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-42px,-85px);opacity:0}}
+    @keyframes r6{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(26px,-78px);opacity:0}}
+    @keyframes r7{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(29px,-111px);opacity:0}}
+    @keyframes r8{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-3px,-103px);opacity:0}}
+    @keyframes r9{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-5px,-106px);opacity:0}}
+    @keyframes r10{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-37px,-82px);opacity:0}}
+    @keyframes r11{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-22px,-77px);opacity:0}}
+    @keyframes r12{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-35px,-79px);opacity:0}}
+    @keyframes r13{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-22px,-77px);opacity:0}}
+    @keyframes r14{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(24px,-93px);opacity:0}}
+    @keyframes r15{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-31px,-119px);opacity:0}}
+    @keyframes r16{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-14px,-71px);opacity:0}}
+    @keyframes r17{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-14px,-76px);opacity:0}}
   </style>
   <g clip-path="url(#card)">
     <rect width="1200" height="150" fill="#0b0a09"/>
     <rect y="42" width="1200" height="66" fill="url(#band)"/>
-    <circle cx="315.5" cy="149.4" r="1.23" fill="#ff6a1a" style="animation:r0 5.93s linear -4.28s infinite"/>
-    <circle cx="730.6" cy="155.3" r="1.55" fill="#ff8a2a" style="animation:r1 6.83s linear -2.02s infinite"/>
-    <circle cx="720.4" cy="148.2" r="0.97" fill="#ffd27a" style="animation:r2 8.01s linear -2.17s infinite"/>
-    <circle cx="578.4" cy="150.5" r="1.81" fill="#ff8a2a" style="animation:r3 6.82s linear -3.37s infinite"/>
-    <circle cx="510.1" cy="159.0" r="1.98" fill="#ffb347" style="animation:r4 8.11s linear -0.68s infinite"/>
-    <circle cx="645.6" cy="151.3" r="1.48" fill="#ff8a2a" style="animation:r5 6.99s linear -6.48s infinite"/>
-    <circle cx="1234.8" cy="148.2" r="1.21" fill="#ff6a1a" style="animation:r6 8.70s linear -5.47s infinite"/>
-    <circle cx="340.0" cy="152.0" r="1.20" fill="#ff8a2a" style="animation:r7 6.06s linear -0.11s infinite"/>
-    <circle cx="405.5" cy="151.2" r="2.02" fill="#ffd27a" style="animation:r8 7.43s linear -4.87s infinite"/>
-    <circle cx="582.6" cy="155.0" r="2.57" fill="#ff6a1a" style="animation:r9 6.04s linear -5.03s infinite"/>
-    <circle cx="1334.8" cy="157.4" r="0.92" fill="#ff6a1a" style="animation:r10 7.31s linear -6.44s infinite"/>
-    <circle cx="551.2" cy="157.9" r="2.04" fill="#ff8a2a" style="animation:r11 5.77s linear -1.40s infinite"/>
-    <circle cx="597.4" cy="149.8" r="1.46" fill="#ff8a2a" style="animation:r12 8.93s linear -2.89s infinite"/>
-    <circle cx="622.0" cy="149.7" r="0.90" fill="#ffb347" style="animation:r13 6.22s linear -2.95s infinite"/>
-    <g class="msg">
+    <circle cx="533.5" cy="154.4" r="1.01" fill="#ff8a2a" style="animation:r0 6.91s linear -0.26s infinite"/>
+    <circle cx="733.0" cy="150.9" r="1.00" fill="#ffb347" style="animation:r1 4.91s linear -4.65s infinite"/>
+    <circle cx="365.6" cy="145.0" r="1.78" fill="#ff8a2a" style="animation:r2 4.72s linear -1.37s infinite"/>
+    <circle cx="348.4" cy="146.3" r="1.08" fill="#ff8a2a" style="animation:r3 5.89s linear -2.19s infinite"/>
+    <circle cx="510.5" cy="145.0" r="1.21" fill="#ff6a1a" style="animation:r4 7.56s linear -2.73s infinite"/>
+    <circle cx="572.3" cy="148.0" r="1.17" fill="#ff6a1a" style="animation:r5 8.01s linear -7.01s infinite"/>
+    <circle cx="572.4" cy="159.7" r="1.08" fill="#ff6a1a" style="animation:r6 6.38s linear -2.69s infinite"/>
+    <circle cx="387.5" cy="159.4" r="1.02" fill="#ffd27a" style="animation:r7 7.01s linear -4.87s infinite"/>
+    <circle cx="316.0" cy="151.3" r="2.16" fill="#ffb347" style="animation:r8 8.75s linear -6.40s infinite"/>
+    <circle cx="408.7" cy="149.0" r="1.77" fill="#ffd27a" style="animation:r9 7.57s linear -0.17s infinite"/>
+    <circle cx="446.8" cy="145.9" r="0.99" fill="#ff6a1a" style="animation:r10 7.96s linear -7.30s infinite"/>
+    <circle cx="637.6" cy="151.9" r="1.15" fill="#ff6a1a" style="animation:r11 6.31s linear -5.45s infinite"/>
+    <circle cx="552.2" cy="149.7" r="2.23" fill="#ff8a2a" style="animation:r12 8.81s linear -5.80s infinite"/>
+    <circle cx="865.1" cy="144.2" r="2.15" fill="#ffd27a" style="animation:r13 5.32s linear -3.24s infinite"/>
+    <circle cx="543.7" cy="157.7" r="2.33" fill="#ff6a1a" style="animation:r14 7.45s linear -2.96s infinite"/>
+    <circle cx="722.3" cy="150.3" r="1.62" fill="#ff6a1a" style="animation:r15 6.30s linear -1.02s infinite"/>
+    <circle cx="554.2" cy="144.0" r="1.13" fill="#ff8a2a" style="animation:r16 4.96s linear -3.04s infinite"/>
+    <circle cx="672.1" cy="146.4" r="1.28" fill="#ff6a1a" style="animation:r17 6.06s linear -6.02s infinite"/>
+        <g class="m" style="opacity:1;animation-delay:-0.54s">
       <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="#f0b35a" filter="url(#halo)" opacity=".55">N+1 QUERIES FELLED</text>
       <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="url(#gold)">N+1 QUERIES FELLED</text>
+    </g>
+    <g class="m" style="opacity:0;animation-delay:-14.94s">
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="#f0b35a" filter="url(#halo)" opacity=".55">CPU FURNACE FELLED</text>
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="url(#gold)">CPU FURNACE FELLED</text>
+    </g>
+    <g class="m" style="opacity:0;animation-delay:-11.34s">
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="#b46bff" filter="url(#halo)" opacity=".55">NEW PURPLE SECTOR</text>
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="url(#purple)">NEW PURPLE SECTOR</text>
+    </g>
+    <g class="m" style="opacity:0;animation-delay:-7.74s">
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="#f0b35a" filter="url(#halo)" opacity=".55">SLOW TESTS FELLED</text>
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="url(#gold)">SLOW TESTS FELLED</text>
+    </g>
+    <g class="m" style="opacity:0;animation-delay:-4.14s">
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="#f0b35a" filter="url(#halo)" opacity=".55">BACKUP WRAITH FELLED</text>
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="url(#gold)">BACKUP WRAITH FELLED</text>
     </g>
   </g>
 </svg>
