@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="t">
+  <title id="t">N+1 queries felled</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6e6b8"/><stop offset=".55" stop-color="#d9b56a"/><stop offset="1" stop-color="#9c7434"/>
+    </linearGradient>
+    <linearGradient id="band" x1="0" x2="1">
+      <stop offset="0" stop-color="#2a2016" stop-opacity="0"/><stop offset=".5" stop-color="#2a2016"/><stop offset="1" stop-color="#2a2016" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="halo" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <clipPath id="card"><rect width="1200" height="150" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .msg{transform-box:fill-box;transform-origin:center;animation:felled 7s ease-out infinite}
+    @keyframes felled{0%,72%{opacity:1;transform:scale(1)}82%,88%{opacity:0;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}
+    @keyframes r0{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-58px,-99px);opacity:0}}
+    @keyframes r1{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(55px,-77px);opacity:0}}
+    @keyframes r2{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-44px,-92px);opacity:0}}
+    @keyframes r3{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-21px,-85px);opacity:0}}
+    @keyframes r4{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(43px,-75px);opacity:0}}
+    @keyframes r5{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-28px,-78px);opacity:0}}
+    @keyframes r6{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(4px,-82px);opacity:0}}
+    @keyframes r7{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-30px,-73px);opacity:0}}
+    @keyframes r8{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(6px,-115px);opacity:0}}
+    @keyframes r9{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(25px,-103px);opacity:0}}
+    @keyframes r10{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-8px,-75px);opacity:0}}
+    @keyframes r11{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-25px,-94px);opacity:0}}
+    @keyframes r12{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(-56px,-114px);opacity:0}}
+    @keyframes r13{0%{transform:translate(0,0);opacity:0}12%{opacity:1}70%{opacity:.8}100%{transform:translate(0px,-82px);opacity:0}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="150" fill="#0b0a09"/>
+    <rect y="42" width="1200" height="66" fill="url(#band)"/>
+    <circle cx="315.5" cy="149.4" r="1.23" fill="#ff6a1a" style="animation:r0 5.93s linear -4.28s infinite"/>
+    <circle cx="730.6" cy="155.3" r="1.55" fill="#ff8a2a" style="animation:r1 6.83s linear -2.02s infinite"/>
+    <circle cx="720.4" cy="148.2" r="0.97" fill="#ffd27a" style="animation:r2 8.01s linear -2.17s infinite"/>
+    <circle cx="578.4" cy="150.5" r="1.81" fill="#ff8a2a" style="animation:r3 6.82s linear -3.37s infinite"/>
+    <circle cx="510.1" cy="159.0" r="1.98" fill="#ffb347" style="animation:r4 8.11s linear -0.68s infinite"/>
+    <circle cx="645.6" cy="151.3" r="1.48" fill="#ff8a2a" style="animation:r5 6.99s linear -6.48s infinite"/>
+    <circle cx="1234.8" cy="148.2" r="1.21" fill="#ff6a1a" style="animation:r6 8.70s linear -5.47s infinite"/>
+    <circle cx="340.0" cy="152.0" r="1.20" fill="#ff8a2a" style="animation:r7 6.06s linear -0.11s infinite"/>
+    <circle cx="405.5" cy="151.2" r="2.02" fill="#ffd27a" style="animation:r8 7.43s linear -4.87s infinite"/>
+    <circle cx="582.6" cy="155.0" r="2.57" fill="#ff6a1a" style="animation:r9 6.04s linear -5.03s infinite"/>
+    <circle cx="1334.8" cy="157.4" r="0.92" fill="#ff6a1a" style="animation:r10 7.31s linear -6.44s infinite"/>
+    <circle cx="551.2" cy="157.9" r="2.04" fill="#ff8a2a" style="animation:r11 5.77s linear -1.40s infinite"/>
+    <circle cx="597.4" cy="149.8" r="1.46" fill="#ff8a2a" style="animation:r12 8.93s linear -2.89s infinite"/>
+    <circle cx="622.0" cy="149.7" r="0.90" fill="#ffb347" style="animation:r13 6.22s linear -2.95s infinite"/>
+    <g class="msg">
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="#f0b35a" filter="url(#halo)" opacity=".55">N+1 QUERIES FELLED</text>
+      <text x="605" y="94" text-anchor="middle" font-family="Cinzel, 'Trajan Pro', 'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="50" font-weight="600" letter-spacing="10" fill="url(#gold)">N+1 QUERIES FELLED</text>
+    </g>
+  </g>
+</svg>
